@@ -1,0 +1,15 @@
+Source: i2c-scan
+Section: utils
+Priority: optional
+Maintainer: Bareboat Necessities <bareboat-necessities@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), cmake, linux-libc-dev
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/bareboat-necessities/i2c-scan
+
+Package: i2c-scan
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Scan Linux I2C buses and identify candidate devices
+ Detect responding I2C addresses on Linux adapters and look up possible
+ device models in a built-in address catalog.
